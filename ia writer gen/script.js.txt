@@ -1,0 +1,22 @@
+function simulateAction(action) {
+    const input = document.getElementById("inputText").value;
+    let result = "";
+
+    if (!input.trim()) {
+        result = "Por favor, escribe algún texto primero.";
+    } else {
+        switch(action) {
+            case "corregido":
+                result = "Texto corregido (simulado):\n" + input;
+                break;
+            case "resumen":
+                result = "Resumen (simulado):\n" + input.substring(0, 100) + "...";
+                break;
+            case "generado":
+                result = "Texto generado (simulado):\n" + input + "\n\nY se genera más contenido automáticamente...";
+                break;
+        }
+    }
+
+    document.getElementById("resultText").innerText = result;
+}

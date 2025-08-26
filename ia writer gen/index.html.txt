@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TextoGen AI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <h2>TextoGen AI</h2>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#premium">Premium</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="container">
+        <h1>Corrige, Resume y Genera Textos con IA</h1>
+        <textarea id="inputText" placeholder="Escribe o pega tu texto aquí..."></textarea>
+        <div class="buttons">
+            <button onclick="simulateAction('corregido')">Corregir</button>
+            <button onclick="simulateAction('resumen')">Resumir</button>
+            <button onclick="simulateAction('generado')">Generar</button>
+        </div>
+        <div id="output">
+            <h3>Resultado:</h3>
+            <p id="resultText">Tu resultado aparecerá aquí.</p>
+        </div>
+    </section>
+
+    <section id="premium" class="container">
+        <h2>Versión Premium</h2>
+        <p>Accede a funciones ilimitadas, resúmenes avanzados y generación de textos con IA real.</p>
+        <ul>
+            <li>✔ Corrección avanzada con IA</li>
+            <li>✔ Resúmenes con detección de ideas clave</li>
+            <li>✔ Generador de textos con estructura profesional</li>
+        </ul>
+        <button class="premium-btn">Suscribirme (simulado)</button>
+    </section>
+
+    <section id="contacto" class="container">
+        <h2>Contacto</h2>
+        <form onsubmit="alert('Gracias por tu mensaje'); return false;">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo" required>
+            <textarea placeholder="Tu mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 TextoGen AI – Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
